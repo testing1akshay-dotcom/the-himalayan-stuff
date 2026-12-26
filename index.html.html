@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The Himalayan Stuff — Himachali-inspired fashion, men's streetwear and accessories. Head office in Dharamshala, Himachal Pradesh.">
+<title>The Himalayan Stuff | Be Stylish. Be Unique.</title>
+<style>
+:root{--green:#123d2a;--deep:#09271c;--lime:#b7e34a;--cream:#f7f4ec;--maroon:#742d3b;--red:#a43c36;--ink:#18231d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink)}
+header{background:var(--deep);color:white;position:sticky;top:0;z-index:5;border-bottom:3px solid var(--lime)}
+.nav{max-width:1180px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:900;letter-spacing:1.4px;font-size:19px}.brand small{display:block;color:var(--lime);font-size:10px;letter-spacing:2px;margin-top:4px}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-size:13px;font-weight:bold}nav a:hover{color:var(--lime)}
+.hero{background:linear-gradient(120deg,rgba(5,32,22,.94),rgba(18,61,42,.86)),radial-gradient(circle at 75% 20%,#8aa77d,transparent 35%);color:white;padding:82px 22px 76px;overflow:hidden}
+.hero-inner{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}
+.eyebrow{color:var(--lime);font-weight:bold;letter-spacing:3px;font-size:12px}.hero h1{font-size:clamp(38px,6vw,72px);line-height:.98;margin:16px 0;letter-spacing:-2px}.hero h1 span{color:var(--lime)}.hero p{font-size:17px;line-height:1.7;color:#e4eee7;max-width:570px}
+.btn{display:inline-block;background:var(--lime);color:var(--deep);padding:14px 22px;border-radius:3px;text-decoration:none;font-weight:900;margin-top:12px}
+.hero-art{min-height:320px;border:1px solid #78937c;border-radius:48% 48% 12px 12px;background:linear-gradient(160deg,#d8e4d2 0 39%,#527b5a 40% 55%,#123d2a 56%);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.hero-art:before,.hero-art:after{content:"";position:absolute;bottom:0;width:0;height:0;border-left:190px solid transparent;border-right:190px solid transparent;border-bottom:245px solid rgba(8,43,30,.85)}
+.hero-art:after{left:25%;border-left-width:130px;border-right-width:130px;border-bottom-color:rgba(255,255,255,.25)}
+.hero-badge{position:relative;z-index:1;background:#fff;color:var(--green);border:5px double var(--green);border-radius:50%;width:210px;height:210px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 12px 30px #071c13}
+.hero-badge strong{font-size:22px;line-height:1.05}.hero-badge span{font-size:10px;letter-spacing:1.4px;margin-top:10px;font-weight:bold}.hero-badge em{font-style:normal;color:var(--maroon);font-size:12px;margin-top:8px;font-weight:bold}
+section{padding:66px 22px}.wrap{max-width:1180px;margin:auto}.section-head{text-align:center;margin-bottom:32px}.section-head .eyebrow{color:var(--maroon)}h2{font-size:clamp(28px,4vw,42px);margin:9px 0;color:var(--green)}.section-head p{color:#66736b;line-height:1.6}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:white;border:1px solid #e2e5dd;box-shadow:0 5px 18px rgba(20,45,30,.06);border-radius:8px;overflow:hidden}
+.art{height:175px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;background:linear-gradient(135deg,#e7eee3,#b9cdb6)}
+.art.dark{background:linear-gradient(135deg,#183e2d,#071e16)}.art.red{background:linear-gradient(135deg,#f1dfd8,#a43c36)}.art.maroon{background:linear-gradient(135deg,#eadde0,#742d3b)}.art.sand{background:linear-gradient(135deg,#eee8d9,#b7a77f)}
+.art .shape{font-size:76px;filter:drop-shadow(0 7px 5px #0002);z-index:1}.art:before{content:"";position:absolute;width:180px;height:180px;border:1px solid #ffffff80;border-radius:50%}
+.card-body{padding:16px}.card h3{margin:0 0 7px;color:var(--green);font-size:17px}.card p{margin:0;color:#6a756e;font-size:13px;line-height:1.5}
+.band{background:var(--green);color:white}.band h2{color:white}.band .section-head p{color:#dce8df}
+.locations{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.location{background:#fff;color:var(--ink);padding:22px;border-top:4px solid var(--lime);border-radius:5px}.location h3{margin:0 0 10px;color:var(--green)}.location p{margin:0;line-height:1.65;color:#59675e;font-size:14px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.about-panel{background:#e6ecdf;padding:30px;border-left:5px solid var(--maroon);line-height:1.75}.about-panel strong{color:var(--green)}
+.contact{background:var(--deep);color:white}.contact h2{color:white}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}.contact a{color:var(--lime);text-decoration:none}.social{display:flex;gap:12px;margin-top:15px}.social a{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid #8ba994;border-radius:50%;font-weight:bold;color:white}
+footer{background:#061b13;color:#b8c9bd;text-align:center;padding:20px;font-size:12px}
+@media(max-width:850px){.hero-inner,.about,.contact-grid{grid-template-columns:1fr}.categories{grid-template-columns:repeat(2,1fr)}.locations{grid-template-columns:1fr}nav{gap:10px}.hero-art{min-height:260px}}
+@media(max-width:520px){.nav{align-items:flex-start;flex-direction:column}nav{font-size:12px}.categories{grid-template-columns:1fr 1fr}.art{height:130px}.art .shape{font-size:58px}.card-body{padding:12px}.hero{padding-top:55px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand">THE HIMALAYAN STUFF<small>BE STYLISH • BE UNIQUE</small></div><nav><a href="#collections">COLLECTIONS</a><a href="#about">ABOUT</a><a href="#outlets">OUTLETS</a><a href="#contact">CONTACT</a></nav></div></header>
+<main>
+<div class="hero"><div class="hero-inner"><div><div class="eyebrow">HIMACHAL-INSPIRED STYLE · ESTD. 2021</div><h1>BE STYLISH.<br><span>BE UNIQUE.</span></h1><p>Mountain roots. Modern attitude. Discover Himachali-inspired wear, everyday men's fashion and lifestyle accessories — brought together under one roof.</p><a class="btn" href="#collections">EXPLORE COLLECTION</a></div><div class="hero-art"><div class="hero-badge"><strong>THE<br>HIMALAYAN<br>STUFF</strong><span>ESTD. 2021</span><em>BE STYLISH • BE UNIQUE</em></div></div></div></div>
+
+<section id="collections"><div class="wrap"><div class="section-head"><div class="eyebrow">OUR COLLECTION</div><h2>Wear Your Own Identity</h2><p>Explore our clothing range and accessories, inspired by Himachal and made for everyday style.</p></div>
+<div class="categories">
+<div class="card"><div class="art red"><span class="shape">🧢</span></div><div class="card-body"><h3>Himachali Pahadi Topi</h3><p>Traditional red, maroon and green colour styles.</p></div></div>
+<div class="card"><div class="art maroon"><span class="shape">🧥</span></div><div class="card-body"><h3>Himachali Jackets</h3><p>Mountain-inspired layers with a classic pahadi feel.</p></div></div>
+<div class="card"><div class="art dark"><span class="shape">👖</span></div><div class="card-body"><h3>Men's Baggy Jeans</h3><p>Relaxed fits for a bold, trendy streetwear look.</p></div></div>
+<div class="card"><div class="art sand"><span class="shape">👖</span></div><div class="card-body"><h3>Men's Korean Pants</h3><p>Clean silhouettes and versatile everyday styling.</p></div></div>
+<div class="card"><div class="art dark"><span class="shape">🧥</span></div><div class="card-body"><h3>Hoodies</h3><p>Comfort-first essentials for cool days and casual fits.</p></div></div>
+<div class="card"><div class="art"><span class="shape">👔</span></div><div class="card-body"><h3>Men's Shirts</h3><p>Smart casual and everyday shirt styles.</p></div></div>
+<div class="card"><div class="art maroon"><span class="shape">🧶</span></div><div class="card-body"><h3>Men's Sweatshirts</h3><p>Easy layering pieces with a contemporary edge.</p></div></div>
+<div class="card"><div class="art"><span class="shape">🧣</span></div><div class="card-body"><h3>More Apparel</h3><p>Fresh styles and seasonal clothing selections.</p></div></div>
+</div></div></section>
+
+<section class="band"><div class="wrap"><div class="section-head"><div class="eyebrow">MORE THAN APPAREL</div><h2>Accessories & Everyday Essentials</h2><p>Complete your look with our range of finishing touches and personal accessories.</p></div>
+<div class="categories">
+<div class="card"><div class="art sand"><span class="shape">👛</span></div><div class="card-body"><h3>Wallets</h3><p>Practical everyday carry essentials.</p></div></div>
+<div class="card"><div class="art dark"><span class="shape">🧷</span></div><div class="card-body"><h3>Belts</h3><p>Classic and casual styling accessories.</p></div></div>
+<div class="card"><div class="art"><span class="shape">🕶️</span></div><div class="card-body"><h3>Eyeglasses</h3><p>Frames and eyewear to complement your style.</p></div></div>
+<div class="card"><div class="art maroon"><span class="shape">🧴</span></div><div class="card-body"><h3>Perfumes & Attar</h3><p>Fragrance options for your everyday signature.</p></div></div>
+</div></div></section>
+
+<section id="about"><div class="wrap about"><div><div class="eyebrow">OUR BRAND</div><h2>Rooted in the Hills.<br>Made for Your Style.</h2><p>THE HIMALAYAN STUFF brings together the spirit of Himachal and today's fashion. From traditional Himachali colours and jackets to modern men's streetwear and useful accessories, our collections are for people who like to express their own identity.</p></div><div class="about-panel"><strong>THE HIMALAYAN STUFF</strong><br>BE STYLISH • BE UNIQUE<br><br>Himachali-inspired fashion, men's clothing and lifestyle accessories. Visit our brand outlets in the Dharamshala and Palampur region.</div></div></section>
+
+<section class="band" id="outlets"><div class="wrap"><div class="section-head"><div class="eyebrow">FIND US</div><h2>Head Office & Brand Outlets</h2><p>Visit us in the beautiful Kangra valley of Himachal Pradesh.</p></div><div class="locations">
+<div class="location"><h3>Head Office</h3><p>Dharamshala, Kangra,<br>Himachal Pradesh, India</p></div>
+<div class="location"><h3>Brand Outlet 01 · Jadrangal</h3><p>Jadrangal, Dharamshala<br>Near Chamunda Devi Temple</p></div>
+<div class="location"><h3>Brand Outlet 02 · Gopalpur</h3><p>Gopalpur, Palampur<br>Near Zoo</p></div>
+</div></div></section>
+
+<section class="contact" id="contact"><div class="wrap"><div class="contact-grid"><div><div class="eyebrow">GET IN TOUCH</div><h2>Let's Connect</h2><p><strong>Head Office:</strong><br>Dharamshala, Kangra, Himachal Pradesh</p><p><strong>Email:</strong><br><a href="mailto:TCS.DHARAMSHALA@YAHOO.COM">TCS.DHARAMSHALA@YAHOO.COM</a></p></div>
+<div><h2>Follow Our Style</h2><p>Find us on Instagram and Facebook.</p><div class="social"><a href="https://www.instagram.com/thehimalayanstuff/" aria-label="Instagram" title="Instagram">◎</a><a href="https://www.facebook.com/thehimalayanstuff" aria-label="Facebook" title="Facebook">f</a></div><p style="margin-top:12px">@thehimalayanstuff</p></div></div></div></section>
+</main><footer>© 2026 THE HIMALAYAN STUFF · BE STYLISH • BE UNIQUE · ESTD. 2021</footer>
+</body></html>
